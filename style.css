@@ -1,0 +1,17 @@
+body {
+    background-color: beige;
+}
+
+.home {
+    text-align: center;
+}
+
+.recipe {
+    margin: 10px 50px 10px 50px;
+}
+
+img {
+    height: 350px;
+    width: 450px;
+
+}
